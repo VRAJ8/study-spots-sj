@@ -87,3 +87,7 @@ node tools/check-links.mjs http://127.0.0.1:8090/study-spots-sj/
 ---
 
 *A student portfolio project. Not affiliated with San José State University. The places are real; ratings are sample values. Map data © OpenStreetMap contributors.*
+
+## License
+
+[GPL-2.0-or-later](LICENSE), the license WordPress themes and plugins are distributed under.
